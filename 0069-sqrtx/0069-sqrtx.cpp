@@ -1,29 +1,26 @@
 class Solution {
 public:
-    long long int binarysearch(int n) {
-        int s = 0;
-        int e = n;
-        long long int mid = s + (e - s) / 2;
-       long long int ans = -1;
+   int solve(int s ,int e,int x){
+    if(s>e)
+    return e;
+int mid=s+(e-s)/2;
+long long sq=1LL*mid*mid;
+if(sq==x)
+return mid;
+if(sq<x)
+return solve(mid+1,e,x);
+else{
+    return solve(s,mid-1,x);
+}
 
-        
-        while (s <= e) {
-            long long int square = mid*mid;
-            if (square == n) {
-                return mid;
-            }
-            if (square < n) {
-                ans = mid;
-                s = mid + 1;
-            } else {
-                e = mid - 1;
-            }
-            mid=s+(e-s)/2;
-        }
-        return ans;
-    }
+   }
+   
 
     int mySqrt(int x) {
-       return binarysearch(x);
+        if(x==0 || x==1)
+        return x;
+
+        return solve(0,x,x);
+
     }
 };
