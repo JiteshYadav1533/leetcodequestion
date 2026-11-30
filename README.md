@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0342-power-of-four) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0204-count-primes) |
@@ -135,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/JiteshYadav1533/leetcodequestion/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
